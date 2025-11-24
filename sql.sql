@@ -1,0 +1,9 @@
+CREATE DATABASE Fotos;
+USE Fotos;
+
+CREATE TABLE imagens (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    caminho VARCHAR(255) NOT NULL,
+    curtidas INT DEFAULT 0,
+    data_upload DATETIME DEFAULT CURRENT_TIMESTAMP
+);
